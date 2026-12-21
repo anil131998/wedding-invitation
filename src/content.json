@@ -1,0 +1,44 @@
+{
+  "opening": {
+    "names": ["Bride", "Groom"],
+    "line": "are getting married",
+    "hint": "Scroll into the rain"
+  },
+  "chapters": [
+    {
+      "photo": "photos/1.jpg",
+      "alt": "Placeholder for a photo of the couple",
+      "title": "You are invited",
+      "body": "With our families, we would love you to be there as we begin our life together."
+    },
+    {
+      "photo": "photos/2.jpg",
+      "alt": "Placeholder for a photo from the couple's story",
+      "title": "How we met",
+      "body": "The first story moment goes here, in one or two lines."
+    },
+    {
+      "photo": "photos/3.jpg",
+      "alt": "Placeholder for a photo from the couple's story",
+      "title": "How we knew",
+      "body": "The second story moment goes here, in one or two lines."
+    },
+    {
+      "photo": "photos/4.jpg",
+      "alt": "Placeholder for a photo of the couple",
+      "title": "Day Month Year",
+      "body": "Ceremony time, then lunch with both families."
+    },
+    {
+      "photo": "photos/5.jpg",
+      "alt": "Placeholder for a photo of the venue",
+      "title": "Venue name",
+      "body": "Street, town and district.",
+      "link": { "label": "Open in Maps", "href": "https://www.google.com/maps" }
+    }
+  ],
+  "closing": {
+    "title": "See you there",
+    "body": "Come rain or shine."
+  }
+}

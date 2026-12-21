@@ -1,0 +1,118 @@
+@font-face {
+  font-family: 'Rozha One';
+  src: url('@fontsource/rozha-one/files/rozha-one-latin-400-normal.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Hind';
+  src: url('@fontsource/hind/files/hind-latin-500-normal.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+
+:root {
+  --cream: #fbf3df;
+  --deep: #0d2419;
+  --screen: 100vh;
+}
+@supports (height: 100svh) {
+  :root { --screen: 100svh; }
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+html { background: #587079; -webkit-text-size-adjust: 100%; }
+
+body {
+  color: var(--cream);
+  font: 500 1.125rem/1.5 'Hind', system-ui, sans-serif;
+  background: linear-gradient(#587079, #cfdbd0 45%, #3f7a35 52%, var(--deep)) fixed;
+  overflow-x: hidden;
+}
+
+#scene {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.35s;
+  pointer-events: none;
+}
+.ready #scene { opacity: 1; }
+
+/* 3D mode: the page itself never scrolls. src/input.ts turns each swipe into one step. */
+.live, .live body { height: 100%; overflow: hidden; overscroll-behavior: none; touch-action: pinch-zoom; }
+.live .chapter { position: fixed; inset: 0; }
+
+.chapter {
+  min-height: var(--screen);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  text-align: center;
+  padding: 0 1.5rem max(2.5rem, env(safe-area-inset-bottom));
+}
+.text {
+  min-height: 34%;
+  max-width: 26rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+h1, h2 {
+  font-family: 'Rozha One', Georgia, serif;
+  font-weight: 400;
+  text-wrap: balance;
+}
+h1 { font-size: clamp(2.75rem, min(19vw, 17vh), 6.5rem); line-height: 0.95; }
+h1 span { display: block; }
+h1 .and { font-size: 0.5em; line-height: 1.3; }
+h2 { font-size: clamp(2rem, 9.5vw, 3rem); line-height: 1.1; }
+p { text-wrap: pretty; }
+h1, h2, p { text-shadow: 0 1px 14px rgb(13 36 25 / 0.55); }
+
+.opening { justify-content: space-between; padding-top: 19vh; }
+.opening .line { font-size: 1.25rem; margin-top: 0.5rem; }
+
+a.go {
+  color: var(--deep);
+  background: var(--cream);
+  text-decoration: none;
+  padding: 0.7rem 1.5rem 0.6rem;
+  border-radius: 999px;
+  margin-top: 0.25rem;
+}
+a.go:focus-visible { outline: 3px solid #f08c98; outline-offset: 3px; }
+
+.flat { display: none; }
+
+#stats {
+  position: fixed;
+  left: 0.5rem;
+  top: max(0.5rem, env(safe-area-inset-top));
+  font: 500 0.6875rem/1.4 ui-monospace, Consolas, monospace;
+  white-space: pre;
+  background: rgb(13 36 25 / 0.8);
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  pointer-events: none;
+}
+#stats:empty { display: none; }
+
+/* Phone held sideways: photo on the left, text on the right (matches scene.ts) */
+@media (max-height: 480px) and (orientation: landscape) {
+  .opening { padding-top: 10vh; padding-bottom: 1rem; }
+  .photo { padding-left: 48%; justify-content: center; }
+  .photo .text { min-height: 0; }
+}
+
+/* No WebGL: still background, ordinary photos */
+.no-webgl #scene { display: none; }
+.no-webgl body { background: var(--deep) url('/scene/field.jpg') center / cover fixed; }
+.no-webgl { scroll-snap-type: y mandatory; }
+.no-webgl .chapter { justify-content: center; gap: 1.5rem; scroll-snap-align: start; scroll-snap-stop: always; }
+.no-webgl .flat { display: block; width: min(80vw, 24rem); border-radius: 1rem; }
+.no-webgl .text { min-height: 0; }
