@@ -1,19 +1,26 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="live">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="robots" content="noindex" />
-    <meta name="theme-color" content="#587079" />
-    <title>Wedding invitation (prototype)</title>
-    <link rel="icon" href="data:," />
-    <link rel="preload" as="fetch" href="/scene/sky.jpg" crossorigin="anonymous" />
+    <meta name="theme-color" content="#f8f1e3" />
+    <!--meta-->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23a8823a' d='M14 3h4v8h8v4h-8v14h-4V15H6v-4h8z'/%3E%3C/svg%3E" />
+    <script>
+      // One swipe = one section. Without the page script (or with ?flat) it falls back to a normal scrolling page.
+      if (/[?&]flat\b/.test(location.search)) document.documentElement.classList.remove('live');
+      else setTimeout(function () { if (!window.__ready) document.documentElement.classList.remove('live'); }, 6000);
+    </script>
+    <script nomodule>document.documentElement.classList.remove('live');</script>
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
-    <canvas id="scene" aria-hidden="true"></canvas>
-    <main id="story"></main>
-    <output id="stats" aria-hidden="true"></output>
+    <div class="frame" aria-hidden="true"><i></i></div>
+    <main id="story">
+<!--sections-->
+    </main>
+    <nav id="dots" aria-label="Sections"></nav>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

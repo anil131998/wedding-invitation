@@ -1,44 +1,65 @@
 {
-  "opening": {
-    "names": ["Bride", "Groom"],
-    "line": "are getting married",
-    "hint": "Scroll into the rain"
+  "siteUrl": "https://anil131998.github.io/wedding-invitation/",
+  "bride": {
+    "name": "Bride",
+    "fullName": "Bride's full name",
+    "parents": "Daughter of\nMr. Father's name & Mrs. Mother's name",
+    "home": "House name, Place"
   },
-  "chapters": [
+  "groom": {
+    "name": "Groom",
+    "fullName": "Groom's full name",
+    "parents": "Son of\nMr. Father's name & Mrs. Mother's name",
+    "home": "House name, Place"
+  },
+  "date": "2027-02-06T11:00:00+05:30",
+  "blessing": "In the name of the Father, and of the Son, and of the Holy Spirit",
+  "cover": "The Holy Matrimony of",
+  "invite": {
+    "title": "You are invited",
+    "body": "With hearts full of joy and gratitude to God, together with our families, we invite you to share in the blessing of our marriage."
+  },
+  "verse": {
+    "text": "What therefore God hath joined together, let not man put asunder.",
+    "ref": "St. Mark 10:9"
+  },
+  "moments": [
+    { "title": "Two hearts, one prayer", "body": "Through every season, God has been writing our story.", "alt": "The couple smiling together at home", "focus": "50% 35%" },
+    { "title": "Flowers & first smiles", "body": "Small moments that became our favourite memories.", "alt": "The couple holding bouquets of roses and sunflowers", "focus": "50% 22%" },
+    { "title": "Laughter all the way", "body": "We promise to keep each other laughing like this.", "alt": "The couple laughing together in a garden", "focus": "50% 45%" },
+    { "title": "Hand in hand", "body": "Walking together into the life God has planned for us.", "alt": "The couple walking arm in arm", "focus": "50% 40%" },
+    { "title": "Ready for forever", "body": "And now, the beginning of our forever.", "alt": "The couple standing together with bouquets", "focus": "50% 30%" }
+  ],
+  "events": [
     {
-      "photo": "photos/1.jpg",
-      "alt": "Placeholder for a photo of the couple",
-      "title": "You are invited",
-      "body": "With our families, we would love you to be there as we begin our life together."
+      "title": "Holy Matrimony",
+      "icon": "church",
+      "photo": "church",
+      "photoAlt": "Front of the Mor Sabor Mor Afroth Cathedral, Akaparambu, with its granite cross",
+      "credit": "Photo: Challiyan, Wikimedia Commons (public domain)",
+      "time": "11:00 AM",
+      "place": "Mor Sabor Mor Afroth Jacobite Syrian Cathedral",
+      "address": "Akaparambu Valiyapally, Angamaly Diocese",
+      "mapQuery": "Mar Sabor Mar Afroth Church Akaparambu"
     },
     {
-      "photo": "photos/2.jpg",
-      "alt": "Placeholder for a photo from the couple's story",
-      "title": "How we met",
-      "body": "The first story moment goes here, in one or two lines."
-    },
-    {
-      "photo": "photos/3.jpg",
-      "alt": "Placeholder for a photo from the couple's story",
-      "title": "How we knew",
-      "body": "The second story moment goes here, in one or two lines."
-    },
-    {
-      "photo": "photos/4.jpg",
-      "alt": "Placeholder for a photo of the couple",
-      "title": "Day Month Year",
-      "body": "Ceremony time, then lunch with both families."
-    },
-    {
-      "photo": "photos/5.jpg",
-      "alt": "Placeholder for a photo of the venue",
-      "title": "Venue name",
-      "body": "Street, town and district.",
-      "link": { "label": "Open in Maps", "href": "https://www.google.com/maps" }
+      "title": "Reception",
+      "icon": "rings",
+      "time": "12:30 PM",
+      "place": "Reception venue name",
+      "address": "Street, Town"
     }
   ],
+  "countdown": { "title": "Counting the days", "done": "Today is the day!" },
+  "gallery": { "title": "Moments" },
   "closing": {
-    "title": "See you there",
-    "body": "Come rain or shine."
+    "title": "With love & prayers",
+    "body": "Your presence and prayers are the greatest gift to us.",
+    "hosts": "Mr. & Mrs. Bride's parents\nMr. & Mrs. Groom's parents"
+  },
+  "rsvp": {
+    "whatsapp": "",
+    "label": "RSVP on WhatsApp",
+    "message": "Hi! We will be there for the wedding."
   }
 }

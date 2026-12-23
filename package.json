@@ -1,22 +1,19 @@
 {
-  "name": "wedding-invitation",
-  "private": true,
-  "version": "0.1.0",
-  "type": "module",
-  "scripts": {
-    "dev": "vite --host",
-    "build": "tsc --noEmit && vite build",
-    "preview": "vite preview --host --port 4173 --strictPort"
-  },
-  "dependencies": {
-    "three": "^0.188.0"
-  },
-  "devDependencies": {
-    "@fontsource/hind": "^5.3.1",
-    "@fontsource/rozha-one": "^5.3.1",
-    "@types/three": "^0.187.0",
-    "sharp": "^0.35.6",
-    "typescript": "^7.1.2",
-    "vite": "^8.4.5"
-  }
+    "name":  "wedding-invitation",
+    "private":  true,
+    "version":  "0.2.0",
+    "type":  "module",
+    "scripts":  {
+                    "dev":  "node tools/photos.mjs \u0026\u0026 vite --host",
+                    "build":  "node tools/photos.mjs \u0026\u0026 tsc --noEmit \u0026\u0026 vite build",
+                    "preview":  "vite preview --host --port 4173 --strictPort",
+                    "photos":  "node tools/photos.mjs"
+                },
+    "devDependencies":  {
+                            "@fontsource/cormorant-garamond":  "^5.3.1",
+                            "@fontsource/great-vibes":  "^5.3.1",
+                            "sharp":  "^0.35.6",
+                            "typescript":  "^7.1.2",
+                            "vite":  "^8.4.5"
+                        }
 }
